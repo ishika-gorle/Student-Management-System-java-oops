@@ -81,7 +81,7 @@ public class StudentManagementSystem {
         System.out.println("Student not found.");
     }
 
-    // ---------- Delete Student ----------
+    
     public static void deleteStudent() {
         System.out.print("Enter Student ID to delete: ");
         int id = sc.nextInt();
@@ -96,7 +96,7 @@ public class StudentManagementSystem {
         System.out.println("Student not found.");
     }
 
-    // ---------- Main Method ----------
+    
     public static void main(String[] args) {
 
         while (true) {
